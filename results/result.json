@@ -1,0 +1,17 @@
+{
+ "name": "uda4_hrda",
+ "group": "P4_UDA",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the source-only reference",
+ "metric": "target val mIoU (19 classes, corrupted KITTI-STEP)",
+ "value": 0.1706,
+ "chance": 0.1535,
+ "first10_loss": 1.03146,
+ "last10_loss": 0.28494,
+ "gpu_h": 1.058,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 09:22",
+ "notes": "HRDA (Hoyer et al. 2022): DAFormer + low-resolution context view (1/2 scale) and high-resolution detail crop (1/2 size) fused with learned scale attention. Workshop: 192 x 640 input (paper: 1024 x 1024 crops); 6000 steps, batch 4 + 4; peak VRAM 5.7 GiB; seed 777"
+}
